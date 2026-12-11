@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Nathan Pembe and Maxime Tisseghem of NVISO on threat modelling an AI agent in a factory that links IT and OT.">
+  <title>Tech &amp; Meet: the AI agent that stopped the production line · Arne Persyn</title>
+  <link href="../../css/style.css" rel="stylesheet">
+  <!-- theme.js has no "defer": it must set light/dark before the page is drawn -->
+  <script src="../../js/theme.js"></script>
+  <script src="../../js/main.js" defer></script>
+</head>
+
+<body data-page="blog">
+  <header class="site-header">
+    <div class="shell">
+      <a class="logo" href="../../index.html">arne<span>.</span>persyn</a>
+      <div class="header-right">
+        <nav class="nav" aria-label="Main">
+          <a href="../about.html" data-page="about">about</a>
+          <a href="../projects.html" data-page="projects">projects</a>
+          <a href="../blog.html" data-page="blog">blog</a>
+          <a href="../cv.html" data-page="cv">experience</a>
+        </nav>
+        <button class="theme-toggle" type="button" aria-label="Toggle theme">
+          <span class="icon" aria-hidden="true"></span><span class="theme-label">theme</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <header class="page-head post-head">
+      <div class="shell grid">
+        <p class="label"><a href="../blog.html"><b>~/</b>blog</a>/tech-and-meet-ai-agent-production-line</p>
+        <h1>Tech &amp; Meet: the AI agent that stopped the production line</h1>
+        <div class="post-meta label">
+          <time datetime="2026-11-26">2026-11-26</time>
+          <span>2 min read</span>
+          <span>#tech</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="post-layout shell grid">
+      <aside class="post-aside">
+        <a class="arrow-link" href="../blog.html">all posts</a>
+      </aside>
+
+      <article class="post-body">
+        <p>When we talk about security, most of the attention goes to IT. But what happens when IT gets linked to OT, the operational technology that runs a factory floor, and you add the factory's AI agent on top? That was the question at a Tech &amp; Meet session at Howest by Nathan Pembe and Maxime Tisseghem from <a href="https://www.nviso.eu/" target="_blank" rel="noopener">NVISO</a>, titled <em>The agent that stopped the production line</em>.</p>
+
+        <figure>
+          <img src="../../images/techmeet-nviso-agent.jpg" alt="Title slide reading The agent that stopped the production line, with the NVISO logo, in a Howest lecture room" loading="lazy">
+          <figcaption class="label">// laptops open, this one was hands-on</figcaption>
+        </figure>
+
+        <h2>Threat modelling a fictional factory</h2>
+        <p>This wasn't a session where you just sit and listen. We worked on a fictional factory with a few production lines and went through a full threat model step by step:</p>
+        <ul>
+          <li>Draw the data flows between the IT side, the OT side and the AI assistant</li>
+          <li>Place the trust boundaries between them</li>
+          <li>Figure out which threat actors would be interested, and what they would want</li>
+          <li>Write out threat scenarios in groups</li>
+          <li>Turn that threat model into an actual attack plan</li>
+        </ul>
+        <p>That last step was the most interesting one. Once you have the data flows on paper, the attack paths start to jump out at you.</p>
+
+        <h2>You don't have to hack the AI itself</h2>
+        <p>What stood out is that the AI agent reads text an attacker could influence: work orders, logs, supplier documents. You don't need to break into the model. Get the right text in front of it, and what starts as a normal IT-style attack can end up stopping a production line.</p>
+
+        <blockquote><p>Every piece of text an agent reads is input, and every input can be attacker-controlled.</p></blockquote>
+
+        <h2>What I took away</h2>
+        <p>I'm building with AI agents myself, so this was a good reality check on how fast the attack surface grows once an agent gets access to real systems. Drawing the data flows and trust boundaries first is something I want to do for my own projects too, before giving an agent any tools. Thanks to Nathan and Maxime for a practical session.</p>
+
+        <div class="post-end">
+          <a class="arrow-link" href="../blog.html">more posts</a>
+          <a class="arrow-link" href="../about.html#contact">get in touch</a>
+        </div>
+      </article>
+    </div>
+  </main>
+
+
+  <footer class="site-footer">
+    <div class="shell grid">
+      <div class="footer-brand">
+        <a class="logo" href="../../index.html">arne<span>.</span>persyn</a>
+        <p>Student developer with a focus on the backend.</p>
+      </div>
+      <div class="footer-col">
+        <p class="label">// pages</p>
+        <ul>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../projects.html">Projects</a></li>
+          <li><a href="../blog.html">Blog</a></li>
+          <li><a href="../cv.html">Experience</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <p class="label">// elsewhere</p>
+        <ul>
+          <li><a href="https://www.linkedin.com/in/arne-persyn-6748ba287/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+          <li><a href="https://github.com/arpe18" target="_blank" rel="noopener">GitHub ↗</a></li>
+          <li><a href="../about.html#contact">Email</a></li>
+        </ul>
+      </div>
+      <div class="footer-bottom label">
+        <span>© <span class="year">2026</span> Arne Persyn</span>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>

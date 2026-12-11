@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Gerben Dierick, CISO at VRT, on security and business continuity for a broadcaster that can't go off air.">
+  <title>Tech &amp; Meet: security when you can't go off air · Arne Persyn</title>
+  <link href="../../css/style.css" rel="stylesheet">
+  <!-- theme.js has no "defer": it must set light/dark before the page is drawn -->
+  <script src="../../js/theme.js"></script>
+  <script src="../../js/main.js" defer></script>
+</head>
+
+<body data-page="blog">
+  <header class="site-header">
+    <div class="shell">
+      <a class="logo" href="../../index.html">arne<span>.</span>persyn</a>
+      <div class="header-right">
+        <nav class="nav" aria-label="Main">
+          <a href="../about.html" data-page="about">about</a>
+          <a href="../projects.html" data-page="projects">projects</a>
+          <a href="../blog.html" data-page="blog">blog</a>
+          <a href="../cv.html" data-page="cv">experience</a>
+        </nav>
+        <button class="theme-toggle" type="button" aria-label="Toggle theme">
+          <span class="icon" aria-hidden="true"></span><span class="theme-label">theme</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <header class="page-head post-head">
+      <div class="shell grid">
+        <p class="label"><a href="../blog.html"><b>~/</b>blog</a>/tech-and-meet-vrt-security</p>
+        <h1>Tech &amp; Meet: security when you can't go off air</h1>
+        <div class="post-meta label">
+          <time datetime="2026-12-11">2026-12-11</time>
+          <span>2 min read</span>
+          <span>#tech</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="post-layout shell grid">
+      <aside class="post-aside">
+        <a class="arrow-link" href="../blog.html">all posts</a>
+      </aside>
+
+      <article class="post-body">
+        <p>Most companies can take a system offline when something goes wrong. A national broadcaster can't just pause the news. That was the starting point of a Tech &amp; Meet session at Howest by Gerben Dierick, CISO and business continuity lead at <a href="https://www.vrt.be/" target="_blank" rel="noopener">VRT</a>, lecturer at UCLL and co-chair of the Media Cybersecurity Group at the EBU.</p>
+
+        <figure>
+          <img src="../../images/techmeet-vrt-about.jpg" alt="Gerben Dierick next to his About me slide: CISO and Business Continuity at VRT, lecturer at UCLL, co-chair Media Cybersecurity Group at EBU" loading="lazy">
+          <figcaption class="label">// "any resemblance to people locked out of their accounts is purely coincidental"</figcaption>
+        </figure>
+
+        <h2>From coax cables to IP networks</h2>
+        <p>Traditional broadcast production ran on SDI: digital video and audio over coax, point to point. Not really something you hack from the other side of the world. Today broadcasting runs on IP-based infrastructure, which means the studio and production side is exposed to the same attacks as any other IT network.</p>
+
+        <figure>
+          <img src="../../images/techmeet-vrt-sdi.jpg" alt="Slide titled Traditional professional media production, showing SDI coax cables and a broadcast router, with the question Secure?" loading="lazy">
+          <figcaption class="label">// the old way: coax, point-to-point. secure?</figcaption>
+        </figure>
+
+        <figure>
+          <img src="../../images/techmeet-vrt-ip-racks.jpg" alt="Slide showing two server racks of network switches and IP media equipment from the EBU live IP media sandbox" loading="lazy">
+          <figcaption class="label">// the new way: racks full of switches</figcaption>
+        </figure>
+
+        <h2>Staying on air during an incident</h2>
+        <p>That one constraint changes a lot. The usual response of isolating a system and shutting it down isn't always an option when you're live. That's why incident response and business continuity have to be planned together: how do you contain an attack while staying on air?</p>
+        <p>It's also why VRT is very strict about security with its close partners. Every supplier connected to the network is a possible way in.</p>
+
+        <h2>When trust is the product</h2>
+        <p>The threats are different too. For a media organisation, phishing and impersonation aren't only a way into the network. A fake message or account in VRT's name can spread disinformation and damage public trust, and for a broadcaster that trust is the product.</p>
+
+        <blockquote><p>For a broadcaster, a breach isn't only about data. It's about whether people still believe what they see.</p></blockquote>
+
+        <h2>What I took away</h2>
+        <p>As a developer, it was a good reminder that security isn't something you bolt on at the end. It's part of how the whole organisation works, from the network design to the suppliers to the people answering the phone. Thanks to Gerben Dierick for the insights.</p>
+
+        <div class="post-end">
+          <a class="arrow-link" href="../blog.html">more posts</a>
+          <a class="arrow-link" href="../about.html#contact">get in touch</a>
+        </div>
+      </article>
+    </div>
+  </main>
+
+
+  <footer class="site-footer">
+    <div class="shell grid">
+      <div class="footer-brand">
+        <a class="logo" href="../../index.html">arne<span>.</span>persyn</a>
+        <p>Student developer with a focus on the backend.</p>
+      </div>
+      <div class="footer-col">
+        <p class="label">// pages</p>
+        <ul>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../projects.html">Projects</a></li>
+          <li><a href="../blog.html">Blog</a></li>
+          <li><a href="../cv.html">Experience</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <p class="label">// elsewhere</p>
+        <ul>
+          <li><a href="https://www.linkedin.com/in/arne-persyn-6748ba287/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+          <li><a href="https://github.com/arpe18" target="_blank" rel="noopener">GitHub ↗</a></li>
+          <li><a href="../about.html#contact">Email</a></li>
+        </ul>
+      </div>
+      <div class="footer-bottom label">
+        <span>© <span class="year">2026</span> Arne Persyn</span>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>
